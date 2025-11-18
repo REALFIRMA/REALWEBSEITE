@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>REAL – Home</title>
+
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="nav-left">
+
+<!-- LOGO + MEGA MENU -->
+<div class="nav-item mega-trigger">
+    <img src="logo.png" class="nav-logo" alt="REAL Logo">
+
+    <div class="mega-menu">
+        <div class="mega-container">
+
+            <div class="mega-section">
+                <h4>Spielen</h4>
+                <div class="empty">Keine Einträge</div>
+
+                <h4>Entdecken</h4>
+
+                <!-- REAL GAME STORE -->
+                <button class="menu-btn"
+                    onclick="window.open('https://192.168.188.185:91/InternetWebseite/Home.html#', '_self')">
+                    <img src="logo.png" class="entry-icon">
+                    Real Games Store
+                </button>
+
+                <!-- SOFIA AI bleibt extern -->
+                <button class="menu-btn"
+                    onclick="window.open('https://fragsofia.de','_blank')">
+                    <img src="logo.png" class="entry-icon">
+                    SOFIA AI
+                </button>
+            </div>
+
+            <div class="mega-divider-vertical"></div>
+
+            <div class="mega-section">
+                <h4>Erstellen</h4>
+
+                <button class="menu-btn"
+                    onclick="window.open('https://192.168.188.185:91/InternetWebseite/html/RealOnlineServices.html', '_self')">
+                    <img src="logo.png" class="entry-icon">
+                    Real Online Services
+                </button>
+
+                <button class="menu-btn"
+                    onclick="window.open('https://192.168.188.185:91/InternetWebseite/html/KidsWebServices.html', '_self')">
+                    <img src="logo.png" class="entry-icon">
+                    Kids Web Services
+                </button>
+
+                <button class="menu-btn"
+                    onclick="window.open('https://192.168.188.185:91/InternetWebseite/html/DeveloperCommunity.html', '_self')">
+                    <img src="logo.png" class="entry-icon">
+                    Entwickler-Community
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<!-- NAV LINKS -->
+<a href="javascript:location.reload()" class="nav-link strong">STORE</a>
+
+<a href="html/Support.html" class="nav-link">Support</a>
+
+
+        <!-- NORMAL DROPDOWN -->
+<div class="dropdown">
+    <span class="nav-link drop-label">Vertreiben ▼</span>
+
+    <div class="dropdown-box">
+
+        <button class="menu-btn small"
+            onclick="window.open('html/StorePartner.html', '_self')">
+            Im Real Store vertreiben
+        </button>
+
+        <button class="menu-btn small"
+            onclick="window.open('html/DeveloperForums.html', '_self')">
+            Entwicklerforen
+        </button>
+
+        <button class="menu-btn small"
+            onclick="window.open('html/Documentation.html', '_self')">
+            Dokumentation
+        </button>
+
+        <button class="menu-btn small"
+            onclick="window.open('html/Learn.html', '_self')">
+            Lernen
+        </button>
+
+    </div>
+</div>
+
+    </div>
+
+    <div class="nav-right">
+
+        <img src="icons/internet.png" class="nav-icon">
+
+<div id="userArea">
+    <button class="glow-btn" onclick="window.open('php/Anmelden.php', '_self')">
+        ANMELDEN
+    </button>
+</div>
+
+
+        <button class="glow-btn">HERUNTERLADEN</button>
+
+    </div>
+
+</nav>
+
+<!-- STORE-BEREICH -->
+<div class="store-wrapper">
+
+    <!-- SUCHLEISTE + LINKS -->
+    <div class="store-header">
+
+        <!-- SUCHLEISTE -->
+        <div class="store-search">
+            <img src="icons/suchen.png" class="search-icon">
+            <input type="text" placeholder="Im Store suchen">
+        </div>
+
+        <!-- LINKS -->
+        <div class="store-links">
+            <a href="#">Entdecken</a>
+            <a href="#">Durchsuchen</a>
+            <a href="#">Neuigkeiten</a>
+        </div>
+
+    </div>
+
+<div class="store-mainbox">
+    <img id="store-slideshow" class="mainbox-img">
+    <div class="slideshow-progress"></div>
+
+    <div class="slide-info">
+        <h2 class="slide-title"></h2>
+        <p class="slide-headline"></p>
+        <p class="slide-desc"></p>
+        <ul class="slide-features"></ul>
+        <div class="slide-system">
+            <p><strong>Minimum:</strong> <span class="sys-min"></span></p>
+            <p><strong>Empfohlen:</strong> <span class="sys-rec"></span></p>
+        </div>
+        <p class="slide-price"></p>
+        <button class="slide-button"></button>
+    </div>
+</div>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
